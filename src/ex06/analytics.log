@@ -1,0 +1,18 @@
+2026-01-10 17:35:23,319 Initializing Research with path=data.csv
+2026-01-10 17:35:23,319 Reading file: data.csv
+2026-01-10 17:35:23,319 File read OK, rows=11
+2026-01-10 17:35:23,319 Initializing Calculations
+2026-01-10 17:35:23,319 Calculated counts: heads=5 tails=6
+2026-01-10 17:35:23,319 Calculating fractions
+2026-01-10 17:35:23,319 Predicting random observations, n=3
+2026-01-10 17:35:23,319 Random prediction generated
+2026-01-10 17:35:23,319 Saving file: report.txt
+2026-01-10 17:35:23,320 File saved successfully
+2026-01-10 17:35:23,320 Sending Telegram message: Отчет успешно создан
+2026-01-10 17:35:23,689 Telegram message sent successfully
+2026-01-10 17:36:52,059 Initializing Research with path=data.csv
+2026-01-10 17:36:52,059 Reading file: data.csv
+2026-01-10 17:36:52,059 File does not exist: data.csv
+2026-01-10 17:36:52,059 Report failed: File does not exist
+2026-01-10 17:36:52,059 Sending Telegram message: Отчет не был создан из-за ошибки
+2026-01-10 17:36:52,407 Telegram message sent successfully
